@@ -1,0 +1,8 @@
+login: root
+password: root 
+
+Сменить пароль: passwd
+Проверить скорость радиомодуля: cat /userdata/etc/radio.conf
+Поменять скорость радиомодуля на 115200: printf 'FIRMWARE_BAUD=115200\nFIRMWARE_FLOW_CTRL=hw\n' > /userdata/etc/radio.conf
+Посмотреть назначенный ip: ip addr show eth0
+
